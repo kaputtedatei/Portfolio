@@ -1716,31 +1716,48 @@ const DETAILS = {
         title: 'KDK Open Air',
         html: `<div class="index-detail">
 
-              <img src="bilder/work/kdk_mockup2.jpg">
-                <figcaption>
-              Lineup des KDK Open Air 2026
+
+              
+              <img src="bilder/work/kdk_mockup_mobile.jpg">
+              <figcaption>
+                  Frames des Prototypen der mobilen Website <br>
               </figcaption>
 
               <h2>
-              Uralte Tempel, Seven Eleven, riesige bunte Schmetterlinge, Wolkenkratzer, Männer in Anzügen, leise Metro. Meine kurze Reise durch Japan war vor allem durch Gegensätze geprägt. Mich faszinieren die Menschen und ihr Zusammenlenben, aber auch die Natur, deren Lebewesen und die Religion, die sie verehrt. 
+              Durch mein Praktikum bei HUSH HUSH bekam ich auch die Möglichkeit, für die Website des KDK Open Air einen Prototypen zu erstellen. Das hat extrem viel Spaß gemacht, da ich das bestehende Branding nutzen und weiterentwickeln konnte. Besonderen wichtig war mir, den kulturellen Wert des Festivals für die Stadt Köln zu betonen. Hier geht's zur <a href="https://kdk-openair.de/" target="_blank" rel="noopener noreferrer"> → fertigen Websiten </a> die von Manuel Paas final in WordPress umgesetzt wurde. 
+              </h2>
+
+              <video class="dynamic-image" style="width: 100%; margin-top: 5em;" autoplay muted loop> <source src="bilder/work/kdk_vid.mp4" type="video/mp4">
+              </video>
+              <figcaption>
+                  Startscreen der finalen Seite, umgesetzt von Manuel Paas
+              </figcaption>
+
+
+
+
+              <h2>
+              Neu war für mich bei diesem Projekt das Anskizzieren einer gesamten Website in Figma. Bisher hatte ich immer eher direkt in WordPress oder VS Code an einer Website gearbeitet. Durch das gestalten in einem Programm, das tatsächlich auf die Gestaltung ausgerichtet ist erleichtert Vieles. 
               </h2>
 
 
-              <img src="bilder/work/kdk_mockup_mobile.jpg">
-                <figcaption>
-              Umland von Hiroshima, gesehen von Miyajima <br>
+
+              <img src="bilder/work/kdk_mockup3.jpg">
+              <figcaption>
+                Aufruf zum Upload von persönlichen Fotos des Festivals, Aufbau von Gemeinschaftsgefühl
               </figcaption>
 
-                            
-              <img src="bilder/work/kdk_mockup3.jpg">
-                <figcaption>
-              Pärchen, Osaka
+
+              
+              <img src="bilder/work/kdk_mockup2.jpg">
+              <figcaption>
+                Lineup des KDK Open Air 2026
               </figcaption>
 
 
               <img src="bilder/work/kdk_mockup1.jpg">
-                <figcaption>
-              Pärchen, Osaka
+              <figcaption>
+                verschiedene Screens der Website
               </figcaption>
 
 

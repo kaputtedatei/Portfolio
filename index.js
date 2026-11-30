@@ -113,6 +113,9 @@ function resetGridItemsOpacity() {
 // Indexeinträge mit Sortierinfos zu Jahren, Nutzerzahlen, alphabetischer Ordnung, continent, aktueller Marktwert
 const timelineData = [
     { id: "BA", year: 2025, categories: ["E"] },
+    { id: "HH", year: "2026", categories: ["M","B","S"] },
+    { id: "NH", year: "2026", categories: ["F"] },  
+    { id: "KDK", year: "2026", categories: ["W", "B"] },  
     { id: "P", year: 2025, categories: ["F"] },
     { id: "PP", year: 2025, categories: ["S", "F"] },
     { id: "SMI", year: 2026, categories: ["W", "E"] },
@@ -128,9 +131,6 @@ const timelineData = [
     { id: "PX", year: 2024, categories: ["T"] },
     { id: "PG", year: 2026, categories: ["F", "B"] },
     { id: "ST", year: "2019+", categories: [] },
-    { id: "HH", year: "2026", categories: ["M","B","S"] },
-    { id: "NH", year: "2026", categories: ["F"] },  
-    { id: "KDK", year: "2026", categories: ["W", "B"] },  
     { id: "ZM", year: "2026", categories: ["F"] },  
   ];
 
