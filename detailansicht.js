@@ -1724,7 +1724,7 @@ const DETAILS = {
               </figcaption>
 
               <h2>
-              Durch mein Praktikum bei HUSH HUSH bekam ich auch die Möglichkeit, für die Website des KDK Open Air einen Prototypen zu erstellen. Das hat extrem viel Spaß gemacht, da ich das bestehende Branding nutzen und weiterentwickeln konnte. Besonderen wichtig war mir, den kulturellen Wert des Festivals für die Stadt Köln zu betonen. Hier geht's zur <a href="https://kdk-openair.de/" target="_blank" rel="noopener noreferrer"> → fertigen Websiten </a> die von Manuel Paas final in WordPress umgesetzt wurde. 
+              Durch mein Praktikum bei HUSH HUSH bekam ich auch die Möglichkeit, für die Website des KDK Open Air einen Prototypen zu erstellen. Das hat extrem viel Spaß gemacht, da ich das bestehende Branding nutzen und weiterentwickeln konnte. Besonders wichtig war mir, den kulturellen Wert des Festivals für die Stadt Köln zu betonen. Hier geht's zur <a href="https://kdk-openair.de/" target="_blank" rel="noopener noreferrer"> → fertigen Website </a> die von Manuel Paas final in WordPress umgesetzt wurde. 
               </h2>
 
               <video class="dynamic-image" style="width: 100%; margin-top: 5em;" autoplay muted loop> <source src="bilder/work/kdk_vid.mp4" type="video/mp4">
@@ -1737,7 +1737,7 @@ const DETAILS = {
 
 
               <h2>
-              Neu war für mich bei diesem Projekt das Anskizzieren einer gesamten Website in Figma. Bisher hatte ich immer eher direkt in WordPress oder VS Code an einer Website gearbeitet. Durch das gestalten in einem Programm, das tatsächlich auf die Gestaltung ausgerichtet ist erleichtert Vieles. 
+              Neu war für mich bei diesem Projekt das Anskizzieren einer gesamten Website in Figma. Bisher hatte ich immer eher direkt in WordPress oder VS Code an einer Website gearbeitet. Durch das Arbeiten mit einem Programm, das tatsächlich auf die Gestaltung ausgerichtet ist, wird Vieles erleichtert und entstehen gleichzeitig mehr Freiheit und Kontrolle.
               </h2>
 
 
