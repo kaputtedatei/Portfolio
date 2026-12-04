@@ -1737,7 +1737,7 @@ const DETAILS = {
 
 
               <h2>
-              Neu war für mich bei diesem Projekt das Anskizzieren einer gesamten Website in Figma. Bisher hatte ich immer eher direkt in WordPress oder VS Code an einer Website gearbeitet. Durch das Arbeiten mit einem Programm, das tatsächlich auf die Gestaltung ausgerichtet ist, wird Vieles erleichtert und entstehen gleichzeitig mehr Freiheit und Kontrolle.
+              Festivals, Konzerte und Partys sind aus meiner Sicht extrem relevant für die lokale Kultur. Ich merke immer mehr, wie wichtig Begegnung, Austausch und Verbindung für eine Gesellschaft sind. Ich brenne für Projekte, die Menschen zusammenbringen.
               </h2>
 
 
