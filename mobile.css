@@ -60,11 +60,11 @@ figcaption {
 }
 
 .column-header {
-  padding: 15px;
+  padding: 13px;
 }
 
 .column-content  {
-  padding: 20px !important ;
+  padding: 10px !important ;
 }
 
 /* keine Grids in Detailspalte */
