@@ -5,6 +5,7 @@ h1, h2, h3, p, .timeline-item, figcaption, .close-btn, .detail-header h1, .index
   font-size: 18px !important;
   hyphens: auto;
   overflow-wrap: break-word;
+  hyphenate-limit-chars: 7 3 3;
 }
 
 figcaption {
@@ -58,7 +59,13 @@ figcaption {
   display: block !important;
 }
 
+.column-header {
+  padding: 15px;
+}
 
+.column-content  {
+  padding: 20px !important ;
+}
 
 /* keine Grids in Detailspalte */
 .image-2,
