@@ -53,6 +53,8 @@ figcaption {
   z-index: 1000 !important;
   overflow-y: auto !important;
   padding: 0 !important;
+  border-left: none !important;
+}
 }
 
 .detail-column.active {
