@@ -3,6 +3,12 @@
       
 h1, h2, h3, p, .timeline-item, figcaption, .close-btn, .detail-header h1, .index-detail {
   font-size: 18px !important;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+figcaption {
+  font-size: 14px !important;
 }
       
     
