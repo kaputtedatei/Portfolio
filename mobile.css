@@ -2,11 +2,10 @@
 
       
 h1, h2, h3, p, .timeline-item, figcaption, .close-btn, .detail-header h1, .index-detail {
-  font-size: 30px !important;
+  /* font-size: 30px !important; */
 }
       
-      
-      
+    
 /* Verstecke col1 (Arbeiten Spalte) */
 #col1 {
   display: none !important;
@@ -27,7 +26,14 @@ h1, h2, h3, p, .timeline-item, figcaption, .close-btn, .detail-header h1, .index
   gap: 4px;
 }
 
+.about-button {
+  display: none;
+}
 
+.about-mobil {
+  display: block;
+  grid-column: 1 / -1; 
+}
 
 /* Detail-Spalte als Fullscreen Overlay */
 .detail-column {

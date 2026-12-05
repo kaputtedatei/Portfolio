@@ -650,3 +650,8 @@ a:hover {
 }
 
 .ft-preview:focus { color: #ff47a7; outline: none; }
+
+
+.about-mobil {
+  display: none;
+}
